@@ -1,0 +1,11 @@
+{
+  "title": "Happy Birthday, My Love ♡",
+  "description": "A romantic birthday scrapbook for your girlfriend, featuring shared photos and videos, a personal love letter, a memory timeline, and a heartfelt surprise.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
