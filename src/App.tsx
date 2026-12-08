@@ -273,6 +273,8 @@ const littleThings = [
 ];
 
 const birthdayWishes = [
+  "Remain faithful to God.",
+  "Remain the child or daughter of God.",
   "A year full of mornings you are excited to wake up to.",
   "The courage to choose every dream that keeps calling your name.",
   "More slow days, deep breaths, and moments that feel like sunshine.",
