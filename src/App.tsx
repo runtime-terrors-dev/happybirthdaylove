@@ -275,12 +275,14 @@ const littleThings = [
 const birthdayWishes = [
   "Remain faithful to God.",
   "Remain the child or daughter of God.",
-  "A year full of mornings you are excited to wake up to.",
-  "The courage to choose every dream that keeps calling your name.",
-  "More slow days, deep breaths, and moments that feel like sunshine.",
-  "New adventures that become stories we tell for years.",
-  "The certainty that you are loved—on every kind of day.",
-  "A thousand little reasons to smile, including me.",
+  "Keep your heart rooted in His grace and love, and may He guide you in everything.",
+  "Constant safety wherever you go.",
+  "A long, peaceful, and healthy life.",
+  "Safety, good health, and blessings for your family too.",
+  "That all your dreams come true, with me right beside you, cheering for you.",
+  "That you always feel how loved you are, today, tomorrow, and always.",
+  "That you kiss me every time we see each other in person. Yes, every single time.",
+  "That you never run out of hugs for me, because I will keep asking for more.",
 ];
 
 const navItems = [

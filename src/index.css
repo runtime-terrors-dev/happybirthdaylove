@@ -1622,6 +1622,18 @@
   left: 100px;
   transform: rotate(9deg);
 }
+.paper-9 {
+  background: #d5e8d4;
+  bottom: 50px;
+  left: 82px;
+  transform: rotate(16deg);
+}
+.paper-10 {
+  background: #d9effb;
+  bottom: 172px;
+  left: 88px;
+  transform: rotate(-4deg);
+}
 .jar-label {
   background: rgba(255, 253, 248, 0.88);
   border: 1px solid rgba(184, 111, 137, 0.18);
